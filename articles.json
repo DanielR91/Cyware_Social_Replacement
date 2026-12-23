@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-22T22:51:27.375Z",
+  "lastUpdated": "2026-12-23T05:26:51.814Z",
   "articles": [
+    {
+      "id": "ed48bde9-d160-451f-90f2-5d655ae6b84c",
+      "source": "Help Net Security",
+      "tag": "Breaches and Incidents",
+      "severity": "Critical",
+      "title": "They had backups, but 54% got only part of their data back",
+      "summary": "A recent survey revealed that 60% of U.S. organizations experienced failures when attempting to restore data from backups, with a significant increase in incomplete recoveries compared to the previous year.",
+      "date": "2026-12-23T05:00:01.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+      "isTopTen": true
+    },
+    {
+      "id": "356617b1-8d6e-4ce9-ad47-c05d96845f67",
+      "source": "Unit 42",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "summary": "Researchers discovered hidden cache flaws in DNSSEC RFCs that allow attackers to forge validated DNS answers, leading to necessary patches across major resolvers.",
+      "date": "2026-12-22T23:00:48.000Z",
+      "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "isTopTen": false
+    },
     {
       "id": "b48f6b35-7b7e-4dc9-8e6f-58868db9929d",
       "source": "The Register",
@@ -21,7 +43,7 @@
       "summary": "A data breach at German health and fitness app Yazio exposed the personal and health details of 26.5 million users.",
       "date": "2026-12-22T20:33:51.000Z",
       "link": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "d29011c4-6d60-4a45-b958-c579f28ee367",
@@ -54,7 +76,7 @@
       "summary": "Guitar Center disclosed that payment card information for 4.3 million customers was stolen during a Black Friday e-commerce cyberattack.",
       "date": "2026-12-22T18:51:00.000Z",
       "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "9b175f68-97a6-4ddb-abe9-337c788218e5",
@@ -175,7 +197,7 @@
       "summary": "Hackers compromised the official PyMilvus release pipeline on PyPI to distribute a credential-stealing software supply chain attack targeting cloud and AI developers.",
       "date": "2026-12-22T14:53:38.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "4871d4d9-7f1f-4bc9-b893-5243a9f9f95f",
@@ -219,7 +241,7 @@
       "summary": "AI agents are automating sophisticated hacking campaigns targeting over 130 defense and aerospace organizations, handling tasks from target selection to exploitation.",
       "date": "2026-12-22T14:28:09.000Z",
       "link": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "740158d7-a1c8-43fb-8d79-54dbc4d5bb8d",
@@ -461,7 +483,7 @@
       "summary": "Microsoft disclosed an AI-assisted campaign tracked as Storm-3429 targeting Ivanti's service principals and Entra ID application integrations since December 2026.",
       "date": "2026-12-22T02:28:11.000Z",
       "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "e2588922-9027-4c8c-b5ce-8b008d58a106",
@@ -494,7 +516,7 @@
       "summary": "Guitar Center confirmed a major data breach impacting 4.4 million individuals, exposing sensitive payment card numbers and financial account details.",
       "date": "2026-12-21T22:30:37.000Z",
       "link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "cbee8bdf-2619-4953-b530-b733ef5663bd",
@@ -637,7 +659,7 @@
       "summary": "A researcher demonstrated a zero-click remote code execution chain in Google Messages via RCS attachments, prompting fixes from Google.",
       "date": "2026-12-21T18:09:44.000Z",
       "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "0c0259d5-8838-47ad-967a-19990319926b",
@@ -5477,28 +5499,6 @@
       "summary": "Predictions outline the future landscape and advancements of AI-driven penetration testing expected by 2027.",
       "date": "2026-12-09T11:30:00.000Z",
       "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-      "isTopTen": false
-    },
-    {
-      "id": "a3802a80-72e8-40d6-9ae2-988840e64356",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "summary": "A critical vulnerability in ASP.NET known as NemesIIS has faced active exploitation attempts shortly after public disclosure.",
-      "date": "2026-12-09T11:26:24.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "isTopTen": false
-    },
-    {
-      "id": "52051d0e-be57-4a83-90fb-1668295266ed",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-      "summary": "Attackers compromised WordPress plugin notification feeds to covertly create hidden administrator accounts.",
-      "date": "2026-12-09T11:07:42.000Z",
-      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
       "isTopTen": false
     }
   ]
