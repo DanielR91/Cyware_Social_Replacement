@@ -1,6 +1,182 @@
 {
-  "lastUpdated": "2026-12-23T05:26:51.814Z",
+  "lastUpdated": "2026-12-23T13:25:38.893Z",
   "articles": [
+    {
+      "id": "bf084d54-d95e-457e-ba9b-c8105c93f260",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "summary": "A DNSSEC validation flaw affects major DNS resolvers like BIND, Knot Resolver, and PowerDNS Recursor, allowing attackers to serve authenticated forged addresses for nonexistent names.",
+      "date": "2026-12-23T12:56:04.000Z",
+      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "isTopTen": true
+    },
+    {
+      "id": "a10238d7-cafb-4193-93c3-6cecd65e3d0c",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "summary": "The Linux kernel project released 548 CVEs in a single day, including a 14-year-old local memory read vulnerability in the TUN network driver.",
+      "date": "2026-12-23T12:16:48.000Z",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "isTopTen": true
+    },
+    {
+      "id": "d6ca5b1d-ed70-46de-af47-678ec2b979ed",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "summary": "Redis confirmed that credentials exposed in a recent development systems breach were used for unauthorized access, though no additional customer impacts were found.",
+      "date": "2026-12-23T12:09:21.000Z",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "isTopTen": false
+    },
+    {
+      "id": "5db985d2-7bae-4fb2-b028-46bfc6f21c05",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "summary": "Attackers leverage social engineering tactics via Microsoft Teams, impersonating IT service desks and using time pressure to trick employees into remote session scams.",
+      "date": "2026-12-23T11:43:04.000Z",
+      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "isTopTen": false
+    },
+    {
+      "id": "ba1e6920-f450-44da-8e4a-646de85b8104",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "summary": "Compromised news websites across multiple countries are deploying DarkSword and Coruna exploit chains to steal sensitive user data like iPhone passwords and crypto wallets.",
+      "date": "2026-12-23T11:41:17.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "isTopTen": true
+    },
+    {
+      "id": "2ee2355a-e219-4b46-be1b-7c7b013d3b8c",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "summary": "An attacker reinvaded Scylla Cloud using previously deleted credentials because secondary services still improperly accepted them.",
+      "date": "2026-12-23T10:00:46.000Z",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "isTopTen": false
+    },
+    {
+      "id": "41e67fb3-9d5d-49ab-ba8c-bd6f7a6bd2a1",
+      "source": "Help Net Security",
+      "tag": "Breaches and Incidents",
+      "severity": "Critical",
+      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+      "summary": "Two French nationals have been charged in the US for allegedly operating as ShinyHunters members, hacking over 60 companies, and founding BreachForums.",
+      "date": "2026-12-23T09:58:27.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+      "isTopTen": false
+    },
+    {
+      "id": "b34eee62-ebe1-44cf-a3ff-d3e1ec158497",
+      "source": "Security Affairs",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
+      "summary": "German police are investigating a teenager who allegedly operated an AI-powered darknet drug market generating nearly €600,000 in sales.",
+      "date": "2026-12-23T09:42:19.000Z",
+      "link": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html",
+      "isTopTen": false
+    },
+    {
+      "id": "ec003eb4-26dc-4369-a05e-9a7f8f72691e",
+      "source": "Help Net Security",
+      "tag": "Breaches and Incidents",
+      "severity": "Critical",
+      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+      "summary": "Ivanti shut down its cloud ITSM platform environments after an AI-driven attack compromised a customer credential database.",
+      "date": "2026-12-23T09:18:19.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+      "isTopTen": true
+    },
+    {
+      "id": "551b14f2-e3e3-445d-a43a-700a1199e252",
+      "source": "Help Net Security",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "Google DeepMind adds security checks between AI agents and their actions",
+      "summary": "Google DeepMind introduced a security oversight agent to review and secure autonomous AI agent actions against prompt injections.",
+      "date": "2026-12-23T09:06:57.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/",
+      "isTopTen": false
+    },
+    {
+      "id": "6c39e9e8-d031-422f-8f88-73e04d20ba66",
+      "source": "The Hacker News",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "summary": "WhatsApp is rolling out hybrid post-quantum encryption to protect one-on-one chats from future quantum computing decryption threats.",
+      "date": "2026-12-23T08:21:46.000Z",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "isTopTen": false
+    },
+    {
+      "id": "746942f9-eda6-4153-9d14-fefa4d4180f4",
+      "source": "Help Net Security",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "High",
+      "title": "Defending against agentic attacks without replacing your security stack",
+      "summary": "Security teams are adapting to fast and adaptive agentic cyberattacks that outpace traditional manual response workflows.",
+      "date": "2026-12-23T08:08:56.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+      "isTopTen": false
+    },
+    {
+      "id": "f5faf31a-4968-417f-a592-e49896e2aa39",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+      "summary": "CISA has added active ServiceNow and Apple vulnerabilities to its Known Exploited Vulnerabilities catalog.",
+      "date": "2026-12-23T07:59:58.000Z",
+      "link": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+      "isTopTen": false
+    },
+    {
+      "id": "67f38af0-bcd1-4460-9f79-582bce116a37",
+      "source": "Help Net Security",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+      "summary": "Experts advise on investigation strategies and controls for security teams when employees leak confidential data into unauthorized AI chatbots.",
+      "date": "2026-12-23T07:00:10.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
+      "isTopTen": false
+    },
+    {
+      "id": "5c67c958-b6f8-46e1-ae9c-b9f6639f7292",
+      "source": "Help Net Security",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+      "summary": "Carnegie Mellon University released GHOSTS, an open-source framework simulating human users to populate cyber training ranges.",
+      "date": "2026-12-23T06:30:17.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+      "isTopTen": false
+    },
+    {
+      "id": "6a2a90f8-a2d1-4c25-a5a9-e73846ad9367",
+      "source": "Help Net Security",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "High",
+      "title": "A 90-day plan for securing enterprise AI",
+      "summary": "A structured 90-day plan addresses enterprise AI security challenges including shadow AI, data leakage, and prompt injection.",
+      "date": "2026-12-23T06:00:30.000Z",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+      "isTopTen": false
+    },
     {
       "id": "ed48bde9-d160-451f-90f2-5d655ae6b84c",
       "source": "Help Net Security",
@@ -10,7 +186,7 @@
       "summary": "A recent survey revealed that 60% of U.S. organizations experienced failures when attempting to restore data from backups, with a significant increase in incomplete recoveries compared to the previous year.",
       "date": "2026-12-23T05:00:01.000Z",
       "link": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "356617b1-8d6e-4ce9-ad47-c05d96845f67",
@@ -175,7 +351,7 @@
       "summary": "Ivanti took its ITSM cloud offline following an automated cyberattack that abused legitimate platform functions using AI tools.",
       "date": "2026-12-22T15:46:05.000Z",
       "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "6b61d562-accb-4cee-a78c-e4ded3330f01",
@@ -197,7 +373,7 @@
       "summary": "Hackers compromised the official PyMilvus release pipeline on PyPI to distribute a credential-stealing software supply chain attack targeting cloud and AI developers.",
       "date": "2026-12-22T14:53:38.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "4871d4d9-7f1f-4bc9-b893-5243a9f9f95f",
@@ -241,7 +417,7 @@
       "summary": "AI agents are automating sophisticated hacking campaigns targeting over 130 defense and aerospace organizations, handling tasks from target selection to exploitation.",
       "date": "2026-12-22T14:28:09.000Z",
       "link": "https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "740158d7-a1c8-43fb-8d79-54dbc4d5bb8d",
@@ -340,7 +516,7 @@
       "summary": "Anthropic and OpenAI launched new AI models featuring significantly enhanced offensive cybersecurity capabilities, following similar releases by Google.",
       "date": "2026-12-22T12:01:04.000Z",
       "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "d1d3df42-2cfd-4c49-a65e-bb57057c88da",
@@ -472,7 +648,7 @@
       "summary": "Apple released emergency patches for iOS and iPadOS to address a zero-day vulnerability in MobileBackup exploited in targeted attacks. The flaw allows arbitrary code execution via maliciously crafted SQLite databases.",
       "date": "2026-12-22T02:39:40.000Z",
       "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "36aaa3a0-ea48-4d77-976f-3e2948607dba",
@@ -483,7 +659,7 @@
       "summary": "Microsoft disclosed an AI-assisted campaign tracked as Storm-3429 targeting Ivanti's service principals and Entra ID application integrations since December 2026.",
       "date": "2026-12-22T02:28:11.000Z",
       "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "e2588922-9027-4c8c-b5ce-8b008d58a106",
@@ -659,7 +835,7 @@
       "summary": "A researcher demonstrated a zero-click remote code execution chain in Google Messages via RCS attachments, prompting fixes from Google.",
       "date": "2026-12-21T18:09:44.000Z",
       "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "0c0259d5-8838-47ad-967a-19990319926b",
@@ -5323,182 +5499,6 @@
       "summary": "Bedrock Data's Metadata Lake has released a ranking of services to help organizations prepare for post-quantum migration based on data exposure risks.",
       "date": "2026-12-09T14:46:05.000Z",
       "link": "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/",
-      "isTopTen": false
-    },
-    {
-      "id": "0c9b082d-d6eb-4552-8974-135fc1d00cee",
-      "source": "Help Net Security",
-      "tag": "Breaches and Incidents",
-      "severity": "Critical",
-      "title": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
-      "summary": "Woolworths suspended its online shopping platform following a second cyberattack, with stolen customer data subsequently offered on the dark web.",
-      "date": "2026-12-09T14:42:03.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/",
-      "isTopTen": false
-    },
-    {
-      "id": "171acb1f-4195-43f9-9976-3742657dff4d",
-      "source": "Help Net Security",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Low",
-      "title": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
-      "summary": "Zenity has introduced a sandboxed environment to execute AI agent skills specifically to detect and prevent malicious behaviors.",
-      "date": "2026-12-09T14:38:06.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/",
-      "isTopTen": false
-    },
-    {
-      "id": "c63d2a79-da3a-46d9-9067-9135473fcf0b",
-      "source": "Security Affairs",
-      "tag": "Breaches and Incidents",
-      "severity": "Critical",
-      "title": "5.3 Million People Affected by Australia Post Data Breach",
-      "summary": "A significant data breach at Australia Post has compromised the personal information of 5.3 million individuals.",
-      "date": "2026-12-09T14:31:59.000Z",
-      "link": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html",
-      "isTopTen": false
-    },
-    {
-      "id": "fe181711-f929-4d7c-9374-9bc59e5943f2",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "summary": "New TURNTAG malware has been discovered targeting internet-exposed Rockwell PLCs by altering their critical alarm and safety settings.",
-      "date": "2026-12-09T14:27:04.000Z",
-      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-      "isTopTen": false
-    },
-    {
-      "id": "6448b3fd-a99d-4c7a-94d2-bad044bb6c67",
-      "source": "The Record",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-      "summary": "A Japanese opposition political party suffered a data breach that exposed the personal information of hundreds of its members.",
-      "date": "2026-12-09T13:45:00.000Z",
-      "link": "https://therecord.media/japan-cyberattack-political-party",
-      "isTopTen": false
-    },
-    {
-      "id": "ac51bf42-bbdd-421d-b66c-1d56821d6333",
-      "source": "The Register",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "High",
-      "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
-      "summary": "Microsoft quickly released a hotpatch for a previously issued hotpatch on the exact same day.",
-      "date": "2026-12-09T13:23:00.000Z",
-      "link": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494",
-      "isTopTen": false
-    },
-    {
-      "id": "bae02489-a887-49b2-b627-ae60e2999bf9",
-      "source": "HackRead",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "High",
-      "title": "China-Linked Cybercrime Service Sells 1,000 Bot-Check Bypasses for as Little as $1",
-      "summary": "A China-linked cybercrime service is selling affordable bot-check bypasses starting at just $1.",
-      "date": "2026-12-09T13:19:45.000Z",
-      "link": "https://hackread.com/china-cybercrime-service-1000-bot-check-bypasses/",
-      "isTopTen": false
-    },
-    {
-      "id": "1be983a3-a640-4df7-9856-fb558bfa0199",
-      "source": "The Record",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "High",
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-      "summary": "UK tests reveal that a Chinese open-weight AI model matches Anthropic’s capabilities in hacking tasks.",
-      "date": "2026-12-09T13:00:00.000Z",
-      "link": "https://therecord.media/china-anthropic-mythos-kimi",
-      "isTopTen": false
-    },
-    {
-      "id": "33903676-304c-45e6-9d74-29bee084e22f",
-      "source": "Help Net Security",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
-      "summary": "Hackers stockpiled numerous GitHub accounts over several months before launching a massive malware distribution campaign.",
-      "date": "2026-12-09T12:50:53.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
-      "isTopTen": false
-    },
-    {
-      "id": "0d9129de-9f45-4a79-8cc5-d3aeb278aae3",
-      "source": "Help Net Security",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
-      "summary": "Pomeroy introduces SmartCyber, a platform combining AI-driven incident response with human oversight.",
-      "date": "2026-12-09T12:43:36.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/",
-      "isTopTen": false
-    },
-    {
-      "id": "5c37df23-8812-48e8-866a-b18950cd0d9f",
-      "source": "Security Affairs",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "High",
-      "title": "Anthropic Limits Claude’s Ability to Find New Weaknesses in Encryption",
-      "summary": "Anthropic restricts Claude's capabilities to prevent it from discovering new encryption weaknesses.",
-      "date": "2026-12-09T12:41:42.000Z",
-      "link": "https://securityaffairs.com/205087/hacking/anthropic-limits-claudes-ability-to-find-new-weaknesses-in-encryption.html",
-      "isTopTen": false
-    },
-    {
-      "id": "54cda65b-3321-4eb0-8f32-05d3e44879dc",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-      "summary": "Researchers successfully chained four gVisor vulnerabilities to escape a container sandbox and obtain host root privileges.",
-      "date": "2026-12-09T12:40:00.000Z",
-      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "isTopTen": false
-    },
-    {
-      "id": "b764f5e7-7433-4b87-8015-25663135e670",
-      "source": "Help Net Security",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
-      "summary": "Zscaler introduces a new feature allowing security teams to retrace the actions of AI agents following a security incident.",
-      "date": "2026-12-09T12:35:51.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/",
-      "isTopTen": false
-    },
-    {
-      "id": "6fc1369c-1cd5-452a-9b2a-e2f919d8acff",
-      "source": "Help Net Security",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
-      "summary": "Sophos provides kernel-level security monitoring solutions tailored for Linux appliance manufacturers.",
-      "date": "2026-12-09T12:26:26.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/",
-      "isTopTen": false
-    },
-    {
-      "id": "3bafc0d0-d898-49bd-b38a-7de416e2faaf",
-      "source": "The Register",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "High",
-      "title": "UK plans new powers to keep suspected hackers on a tight leash",
-      "summary": "The UK is planning to introduce new legal powers to restrict the activities of suspected hackers.",
-      "date": "2026-12-09T12:01:23.000Z",
-      "link": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
-      "isTopTen": false
-    },
-    {
-      "id": "d96d4b30-65d0-4fb6-b519-28bd971d72d9",
-      "source": "The Hacker News",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-      "summary": "Predictions outline the future landscape and advancements of AI-driven penetration testing expected by 2027.",
-      "date": "2026-12-09T11:30:00.000Z",
-      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
       "isTopTen": false
     }
   ]
