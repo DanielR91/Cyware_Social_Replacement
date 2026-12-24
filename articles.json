@@ -1,6 +1,39 @@
 {
-  "lastUpdated": "2026-12-23T20:29:57.454Z",
+  "lastUpdated": "2026-12-24T01:15:09.051Z",
   "articles": [
+    {
+      "id": "7b948add-c057-4ac6-8bf3-70cf91994953",
+      "source": "Unit 42",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "2026 Wrapped: Unit 42 Insights Edition",
+      "summary": "Unit 42 published a year-end recap of its most popular security insights and recommended strategic planning approaches for the upcoming year.",
+      "date": "2026-12-23T23:00:36.000Z",
+      "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+      "isTopTen": false
+    },
+    {
+      "id": "6e1a41db-fa5a-4da1-8762-9165a6927765",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
+      "summary": "Anthropic highlighted that its AI-driven scanner successfully assisted in identifying and fixing over 21,000 open-source software flaws within two months.",
+      "date": "2026-12-23T21:37:58.000Z",
+      "link": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
+      "isTopTen": false
+    },
+    {
+      "id": "511f1dad-5762-4f3f-bbbd-78814c0f6049",
+      "source": "The Record",
+      "tag": "Laws, Policy, Regulations",
+      "severity": "High",
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "summary": "MoneyGram agreed to a $5 million settlement with New York regulators following compliance violations related to a 2024 cyberattack.",
+      "date": "2026-12-23T21:25:00.000Z",
+      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "isTopTen": false
+    },
     {
       "id": "db65f171-abf4-4e9e-94e6-f6e492a7542c",
       "source": "The Record",
@@ -10,7 +43,29 @@
       "summary": "The City of Omaha confirmed a ransomware attack involving data theft affecting hundreds of thousands of residents amid a wave of municipal cyber incidents.",
       "date": "2026-12-23T20:00:00.000Z",
       "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "isTopTen": false
+    },
+    {
+      "id": "609b0a46-26bb-4578-b6c1-bd4c1ab2f3dd",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+      "summary": "Trellix confirmed active exploits against three critical vulnerabilities in its HX endpoint security appliances prior to patch availability.",
+      "date": "2026-12-23T19:42:50.000Z",
+      "link": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
       "isTopTen": true
+    },
+    {
+      "id": "adbef396-06a4-4567-a332-e6c4d9d241cd",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "summary": "Anthropic reported that open-source maintainers patched over 21,000 vulnerabilities discovered by its AI-powered OSS Scanner tool.",
+      "date": "2026-12-23T19:36:16.000Z",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "isTopTen": false
     },
     {
       "id": "32ac1ef4-2a25-4f63-96c0-a43521fed26c",
@@ -131,7 +186,7 @@
       "summary": "A DNSSEC validation flaw affects major DNS resolvers like BIND, Knot Resolver, and PowerDNS Recursor, allowing attackers to serve authenticated forged addresses for nonexistent names.",
       "date": "2026-12-23T12:56:04.000Z",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "a10238d7-cafb-4193-93c3-6cecd65e3d0c",
@@ -142,7 +197,7 @@
       "summary": "The Linux kernel project released 548 CVEs in a single day, including a 14-year-old local memory read vulnerability in the TUN network driver.",
       "date": "2026-12-23T12:16:48.000Z",
       "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "d6ca5b1d-ed70-46de-af47-678ec2b979ed",
@@ -219,7 +274,7 @@
       "summary": "Ivanti shut down its cloud ITSM platform environments after an AI-driven attack compromised a customer credential database.",
       "date": "2026-12-23T09:18:19.000Z",
       "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "551b14f2-e3e3-445d-a43a-700a1199e252",
@@ -241,7 +296,7 @@
       "summary": "WhatsApp is rolling out hybrid post-quantum encryption to protect one-on-one chats from future quantum computing decryption threats.",
       "date": "2026-12-23T08:21:46.000Z",
       "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "746942f9-eda6-4153-9d14-fefa4d4180f4",
@@ -340,7 +395,7 @@
       "summary": "A data breach at German health and fitness app Yazio exposed the personal and health details of 26.5 million users.",
       "date": "2026-12-22T20:33:51.000Z",
       "link": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "d29011c4-6d60-4a45-b958-c579f28ee367",
@@ -637,7 +692,7 @@
       "summary": "Anthropic and OpenAI launched new AI models featuring significantly enhanced offensive cybersecurity capabilities, following similar releases by Google.",
       "date": "2026-12-22T12:01:04.000Z",
       "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "d1d3df42-2cfd-4c49-a65e-bb57057c88da",
@@ -670,7 +725,7 @@
       "summary": "Apple has released patches for an actively exploited iPhone zero-day vulnerability along with a serious TLS certificate validation flaw.",
       "date": "2026-12-22T11:54:05.000Z",
       "link": "https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "d06b7ded-b8b6-4d19-92e2-90cfdd984539",
@@ -769,7 +824,7 @@
       "summary": "Apple released emergency patches for iOS and iPadOS to address a zero-day vulnerability in MobileBackup exploited in targeted attacks. The flaw allows arbitrary code execution via maliciously crafted SQLite databases.",
       "date": "2026-12-22T02:39:40.000Z",
       "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "36aaa3a0-ea48-4d77-976f-3e2948607dba",
@@ -5444,61 +5499,6 @@
       "summary": "Advocacy groups are urging Congress to include the Stop CSAM Act in the upcoming defense bill.",
       "date": "2026-12-09T22:19:22.000Z",
       "link": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
-      "isTopTen": false
-    },
-    {
-      "id": "c46254d3-3c3d-4045-835c-4d333e09b170",
-      "source": "Security Affairs",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
-      "summary": "Threat actors are actively targeting a critical vulnerability in Ivanti ITSM following its disclosure.",
-      "date": "2026-12-09T22:02:18.000Z",
-      "link": "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
-      "isTopTen": false
-    },
-    {
-      "id": "efbe47ef-05d4-4f84-99c1-e94e980a516f",
-      "source": "The Record",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "Low",
-      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-      "summary": "A high court ruled that a 1988 VHS rental privacy law applies to modern online video consumers.",
-      "date": "2026-12-09T21:32:00.000Z",
-      "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-      "isTopTen": false
-    },
-    {
-      "id": "198d4959-bf9d-4d2e-a9c5-deb568637a06",
-      "source": "CyberScoop",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
-      "summary": "Hackers are actively scanning servers to exploit a newly disclosed Microsoft vulnerability named NemesIIS.",
-      "date": "2026-12-09T21:04:30.000Z",
-      "link": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
-      "isTopTen": false
-    },
-    {
-      "id": "866cd5c7-f4ee-4138-b342-61dcd02e6ebc",
-      "source": "The Register",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-      "summary": "A critical Microsoft NemesIIS bug is experiencing widespread attacks only hours after its public disclosure.",
-      "date": "2026-12-09T20:52:52.000Z",
-      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-      "isTopTen": false
-    },
-    {
-      "id": "2d1b9293-54a7-46f6-9114-7625a91f0192",
-      "source": "CyberScoop",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "High",
-      "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
-      "summary": "Congress is rushing to pass critical cybersecurity provisions, including the CISA 2015 extension and surveillance powers.",
-      "date": "2026-12-09T20:00:00.000Z",
-      "link": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
       "isTopTen": false
     }
   ]
