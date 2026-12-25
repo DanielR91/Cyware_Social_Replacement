@@ -1,6 +1,50 @@
 {
-  "lastUpdated": "2026-12-25T01:09:28.669Z",
+  "lastUpdated": "2026-12-25T10:01:12.238Z",
   "articles": [
+    {
+      "id": "22a45877-1dfc-4e4f-a798-4ed0b94b95a8",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "An iOS certificate flaw allowed nearby attackers to silently force iPhones to open malicious AirDrop files without user interaction. Apple addressed the vulnerability in iOS 27.3.1.",
+      "date": "2026-12-25T06:53:34.000Z",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "isTopTen": false
+    },
+    {
+      "id": "0c61d22b-439e-48bc-82d8-753bae5ad76f",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A compromised Eclipse Adoptium signing key was used to briefly alter the download URL for an Eclipse Temurin 17 Linux build on its marketplace listing.",
+      "date": "2026-12-25T06:09:38.000Z",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "isTopTen": false
+    },
+    {
+      "id": "1dfec354-504d-426f-ab2a-0cbbff6e2064",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "A backdoor was discovered in the Anacron package shipped with Ubuntu and Debian, capable of executing payloads with root privileges.",
+      "date": "2026-12-25T05:46:28.000Z",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "isTopTen": true
+    },
+    {
+      "id": "98d15513-4840-451c-95ff-cc16c89ab1aa",
+      "source": "Security Affairs",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+      "summary": "Singapore's NHG Health suffered an unauthorized access incident affecting the CRM system data of 1.1 million individuals, though no exfiltration was found.",
+      "date": "2026-12-25T01:45:20.000Z",
+      "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
+      "isTopTen": true
+    },
     {
       "id": "13746268-2ab4-4243-af49-17d700ed0294",
       "source": "The Register",
@@ -21,7 +65,7 @@
       "summary": "Researchers discovered hacking campaigns utilizing AI agents to target dozens of US government organizations and defense suppliers.",
       "date": "2026-12-24T18:55:23.000Z",
       "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "64a58fd0-b16b-4e6b-bdd4-18d0eea73d32",
@@ -32,7 +76,7 @@
       "summary": "A data breach at an external cloud provider for KFC Japan may have exposed personal information for up to 17.45 million app users.",
       "date": "2026-12-24T17:54:34.000Z",
       "link": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "8a87c328-ef27-4f49-ae38-2102543b8485",
@@ -120,7 +164,7 @@
       "summary": "A cyberattack on the French Interior Ministry compromised police email accounts and access codes, exposing sensitive files and police data.",
       "date": "2026-12-24T14:41:37.000Z",
       "link": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "e4d29404-88bd-404a-8039-895fd5688a21",
@@ -230,7 +274,7 @@
       "summary": "CISA added actively exploited zero-day vulnerabilities in Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog.",
       "date": "2026-12-24T05:48:28.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "b244eed8-b84f-4491-b692-210df21d485e",
@@ -395,7 +439,7 @@
       "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on default installations.",
       "date": "2026-12-23T16:09:00.000Z",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "c0d63670-2bda-48e2-8c5f-2369de4d0138",
@@ -659,7 +703,7 @@
       "summary": "A data breach at German health and fitness app Yazio exposed the personal and health details of 26.5 million users.",
       "date": "2026-12-22T20:33:51.000Z",
       "link": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "d29011c4-6d60-4a45-b958-c579f28ee367",
@@ -681,7 +725,7 @@
       "summary": "US prosecutors unsealed an indictment charging two alleged members of the ShinyHunters hacking group with data theft, extortion, and running BreachForums.",
       "date": "2026-12-22T18:56:55.000Z",
       "link": "https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "e7d2b178-a7fa-494e-b3d7-c728ca804017",
@@ -769,7 +813,7 @@
       "summary": "Apple released patches for critical iPhone vulnerabilities, including a MobileBackup zero-day suspected of being exploited in targeted spyware attacks.",
       "date": "2026-12-22T17:06:17.000Z",
       "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "8b366e08-db99-49dc-b53d-096b113b03ec",
@@ -5455,50 +5499,6 @@
       "summary": "A top House Democrat has accused the FBI director of a cover-up related to an NCIC breach and demanded testimony.",
       "date": "2026-12-10T16:04:53.000Z",
       "link": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
-      "isTopTen": false
-    },
-    {
-      "id": "de12624d-7b36-4795-8362-5606a93a6fa4",
-      "source": "Help Net Security",
-      "tag": "Breaches and Incidents",
-      "severity": "Critical",
-      "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
-      "summary": "Major cybersecurity vendors Fortinet, F5, and Palo Alto Networks have confirmed active attacks targeting their products.",
-      "date": "2026-12-10T14:50:46.000Z",
-      "link": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
-      "isTopTen": false
-    },
-    {
-      "id": "cafb2c95-f284-4236-9e18-e7618f2f388a",
-      "source": "Security Affairs",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Apache HTTP Server 2.4.72 Fixes Critical Flaw and 13 Additional Vulnerabilities",
-      "summary": "Apache has released version 2.4.72 to address a critical security flaw along with 13 additional vulnerabilities.",
-      "date": "2026-12-10T14:24:00.000Z",
-      "link": "https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
-      "isTopTen": false
-    },
-    {
-      "id": "5b329e8f-82ee-4061-9b9f-1213aec78390",
-      "source": "The Record",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-      "summary": "Nestlé has confirmed a data breach following claims of responsibility by two separate hacking groups.",
-      "date": "2026-12-10T14:21:00.000Z",
-      "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-      "isTopTen": false
-    },
-    {
-      "id": "6b39871f-9c13-4ce0-8e32-1277c2731aa5",
-      "source": "The Record",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-      "summary": "An Australian grocery chain temporarily took down its online platforms in response to a disruptive cyber incident.",
-      "date": "2026-12-10T14:10:00.000Z",
-      "link": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
       "isTopTen": false
     }
   ]
