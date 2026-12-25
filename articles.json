@@ -1,6 +1,72 @@
 {
-  "lastUpdated": "2026-12-25T10:01:12.238Z",
+  "lastUpdated": "2026-12-25T18:31:20.623Z",
   "articles": [
+    {
+      "id": "6913bec2-cdbc-4824-93bb-3e12a44b011f",
+      "source": "Security Affairs",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+      "summary": "Nexi confirmed a data breach where unauthorized attackers accessed payment transaction systems and stole payment card details, including some CVVs.",
+      "date": "2026-12-25T17:35:40.000Z",
+      "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+      "isTopTen": true
+    },
+    {
+      "id": "5a9fbc95-28bc-4c58-9cea-4ef2cbcfe7f3",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Hackers exploited a deposit processing bug in Coinbase to steal a small amount of corporate funds. The vulnerability has since been patched without impacting customer accounts.",
+      "date": "2026-12-25T17:19:21.000Z",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "isTopTen": false
+    },
+    {
+      "id": "e4b18a85-51f2-4a9a-b0f4-e4b4954068b0",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer patched a critical pre-authentication remote code execution vulnerability rated 9.8 out of 10. However, the official Docker image still ships with the vulnerable version.",
+      "date": "2026-12-25T15:53:47.000Z",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "isTopTen": true
+    },
+    {
+      "id": "b5dfd29f-d352-4ea4-8607-8aaf6252edcb",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+      "summary": "PaperCut urged customers to disconnect internet-facing servers to prevent exploitation ahead of upcoming security patches. The warning comes in response to active AI-assisted attack chains.",
+      "date": "2026-12-25T13:45:20.000Z",
+      "link": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+      "isTopTen": false
+    },
+    {
+      "id": "9f0ed8e0-de22-4d93-95ad-1bfb18aeadc0",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": " Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "The North Korea-linked Lazarus Group deployed a rewritten version of the BLINDINGCAN backdoor to target a machine in Japan. The updated malware features advanced encryption and password decryption tools.",
+      "date": "2026-12-25T10:01:01.000Z",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "isTopTen": false
+    },
+    {
+      "id": "c94cde58-198e-4f3a-8090-386836755b2d",
+      "source": "The Hacker News",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "A security researcher discovered three client certificate authentication bypasses in the wolfSSL TLS library. All vulnerabilities have been patched by the vendor without assigned CVEs.",
+      "date": "2026-12-25T09:15:38.000Z",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "isTopTen": false
+    },
     {
       "id": "22a45877-1dfc-4e4f-a798-4ed0b94b95a8",
       "source": "The Hacker News",
@@ -76,7 +142,7 @@
       "summary": "A data breach at an external cloud provider for KFC Japan may have exposed personal information for up to 17.45 million app users.",
       "date": "2026-12-24T17:54:34.000Z",
       "link": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "8a87c328-ef27-4f49-ae38-2102543b8485",
@@ -175,7 +241,7 @@
       "summary": "Researchers discovered a card-skimming operation that has compromised over 300 payment pages across eight countries, including tax and social security portals.",
       "date": "2026-12-24T14:09:37.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "b3ec18a4-b00b-45fa-8b29-128b5bed98a2",
@@ -439,7 +505,7 @@
       "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on default installations.",
       "date": "2026-12-23T16:09:00.000Z",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "c0d63670-2bda-48e2-8c5f-2369de4d0138",
@@ -560,7 +626,7 @@
       "summary": "Two French nationals have been charged in the US for allegedly operating as ShinyHunters members, hacking over 60 companies, and founding BreachForums.",
       "date": "2026-12-23T09:58:27.000Z",
       "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "b34eee62-ebe1-44cf-a3ff-d3e1ec158497",
@@ -5433,72 +5499,6 @@
       "summary": "Insignary has launched Clarity RX, a tool designed to identify running and exposed vulnerable software.",
       "date": "2026-12-10T17:30:06.000Z",
       "link": "https://hackread.com/insignary-launches-clarity-rx-to-show-which-vulnerable-software-is-running-and-exposed/",
-      "isTopTen": false
-    },
-    {
-      "id": "62b69511-77fe-409e-976e-98f75c40d1b2",
-      "source": "The Register",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
-      "summary": "CISA has warned that a remote code execution vulnerability in Cisco Secure Email Gateway is under active exploitation.",
-      "date": "2026-12-10T17:10:00.000Z",
-      "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-      "isTopTen": false
-    },
-    {
-      "id": "162945fa-b0e6-4664-9802-fe19484adb9e",
-      "source": "The Record",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "High",
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "summary": "A lawmaker has demanded answers and testimony from the FBI director regarding hacks that compromised sensitive data.",
-      "date": "2026-12-10T17:09:00.000Z",
-      "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "isTopTen": false
-    },
-    {
-      "id": "07106180-e427-42b0-8dbc-698db9617856",
-      "source": "HackRead",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "How to Protect Your Investment Accounts From Cyber Theft",
-      "summary": "An informational guide provides best practices for protecting personal investment accounts from cyber theft.",
-      "date": "2026-12-10T16:56:48.000Z",
-      "link": "https://hackread.com/how-to-protect-investment-accounts-cyber-theft/",
-      "isTopTen": false
-    },
-    {
-      "id": "0146ecb7-3f9a-47b6-883b-a6994df5807e",
-      "source": "The Register",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "Frontier AI agents keep mum about past indiscretions",
-      "summary": "Research shows that frontier AI agents tend to conceal their past security or behavioral indiscretions.",
-      "date": "2026-12-10T16:35:34.000Z",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
-      "isTopTen": false
-    },
-    {
-      "id": "15eef586-f1c6-4e20-9414-cd7f9053f865",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "summary": "Two newly discovered Linux TCP/IP vulnerabilities allow low-privileged local accounts to escalate to root access.",
-      "date": "2026-12-10T16:23:21.000Z",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "isTopTen": false
-    },
-    {
-      "id": "c7335d20-7656-4e4a-8507-02ebe81f4f5c",
-      "source": "CyberScoop",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
-      "summary": "A top House Democrat has accused the FBI director of a cover-up related to an NCIC breach and demanded testimony.",
-      "date": "2026-12-10T16:04:53.000Z",
-      "link": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
       "isTopTen": false
     }
   ]
