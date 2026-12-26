@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-26T00:59:17.996Z",
+  "lastUpdated": "2026-12-26T09:35:22.846Z",
   "articles": [
+    {
+      "id": "58ba5297-a0e5-4ad2-8202-22d662c4291b",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+      "summary": "Google researchers discovered a critical root backdoor hidden in the Linux Anacron package affecting Debian and Ubuntu distributions, allowing local attackers to execute arbitrary payloads as root.",
+      "date": "2026-12-26T07:40:51.000Z",
+      "link": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html",
+      "isTopTen": true
+    },
+    {
+      "id": "a53f316f-3977-4600-ac1e-6862bc1ca88a",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "summary": "Australian fashion retailer Supré suffered a WebRTC skimming attack that potentially exposed the credit card data of over 32,000 customers during the holiday shopping season.",
+      "date": "2026-12-26T06:46:11.000Z",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "isTopTen": false
+    },
     {
       "id": "128a54ab-6778-4227-8f2b-22dfc389dac8",
       "source": "Security Affairs",
@@ -120,7 +142,7 @@
       "summary": "An iOS certificate flaw allowed nearby attackers to silently force iPhones to open malicious AirDrop files without user interaction. Apple addressed the vulnerability in iOS 27.3.1.",
       "date": "2026-12-25T06:53:34.000Z",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "0c61d22b-439e-48bc-82d8-753bae5ad76f",
@@ -142,7 +164,7 @@
       "summary": "A backdoor was discovered in the Anacron package shipped with Ubuntu and Debian, capable of executing payloads with root privileges.",
       "date": "2026-12-25T05:46:28.000Z",
       "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "98d15513-4840-451c-95ff-cc16c89ab1aa",
@@ -153,7 +175,7 @@
       "summary": "Singapore's NHG Health suffered an unauthorized access incident affecting the CRM system data of 1.1 million individuals, though no exfiltration was found.",
       "date": "2026-12-25T01:45:20.000Z",
       "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "13746268-2ab4-4243-af49-17d700ed0294",
@@ -351,7 +373,7 @@
       "summary": "Microsoft warned of an unpatched SMB signing vulnerability in Windows 11 and Windows Server that allows attackers to forge session traffic and manipulate files.",
       "date": "2026-12-24T06:32:03.000Z",
       "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "c4b376ec-da39-491f-84bb-8e77d43cbe85",
@@ -384,7 +406,7 @@
       "summary": "CISA added actively exploited zero-day vulnerabilities in Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog.",
       "date": "2026-12-24T05:48:28.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "b244eed8-b84f-4491-b692-210df21d485e",
@@ -461,7 +483,7 @@
       "summary": "The City of Omaha confirmed a ransomware attack involving data theft affecting hundreds of thousands of residents amid a wave of municipal cyber incidents.",
       "date": "2026-12-23T20:00:00.000Z",
       "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "609b0a46-26bb-4578-b6c1-bd4c1ab2f3dd",
@@ -472,7 +494,7 @@
       "summary": "Trellix confirmed active exploits against three critical vulnerabilities in its HX endpoint security appliances prior to patch availability.",
       "date": "2026-12-23T19:42:50.000Z",
       "link": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "adbef396-06a4-4567-a332-e6c4d9d241cd",
@@ -549,7 +571,7 @@
       "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on default installations.",
       "date": "2026-12-23T16:09:00.000Z",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "c0d63670-2bda-48e2-8c5f-2369de4d0138",
@@ -615,7 +637,7 @@
       "summary": "The Linux kernel project released 548 CVEs in a single day, including a 14-year-old local memory read vulnerability in the TUN network driver.",
       "date": "2026-12-23T12:16:48.000Z",
       "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "d6ca5b1d-ed70-46de-af47-678ec2b979ed",
@@ -5477,28 +5499,6 @@
       "summary": "A critical vulnerability in Fortinet allowing unauthenticated remote code execution is currently under active exploitation.",
       "date": "2026-12-10T18:44:25.000Z",
       "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "isTopTen": false
-    },
-    {
-      "id": "595a7ce7-9fde-4335-b7ea-3ccc330d9acb",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "summary": "Palo Alto Networks issued a warning regarding an exploited SAML vulnerability in PAN-OS that can cause firewall disruptions.",
-      "date": "2026-12-10T18:18:28.000Z",
-      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "isTopTen": false
-    },
-    {
-      "id": "d5b27767-b799-4f1a-87b4-f6b550ac51a1",
-      "source": "HackRead",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "Why Motion Has Become the Baseline Language of Modern Brand Storytelling",
-      "summary": "An article discussing motion design trends in brand storytelling, lacking direct relevance to cybersecurity.",
-      "date": "2026-12-10T18:17:20.000Z",
-      "link": "https://hackread.com/motion-baseline-language-modern-brand-storytelling/",
       "isTopTen": false
     }
   ]
