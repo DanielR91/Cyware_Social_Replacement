@@ -1,6 +1,17 @@
 {
-  "lastUpdated": "2026-12-26T17:31:20.247Z",
+  "lastUpdated": "2026-12-26T21:33:20.816Z",
   "articles": [
+    {
+      "id": "553f1b6c-e1c1-4544-8487-8cb1befdf9c4",
+      "source": "Security Affairs",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "Critical",
+      "title": "Linux TCP Exploit Chains Two Old Kernel Bugs to Gain Remote Root Access",
+      "summary": "A security researcher demonstrated a remote root exploit for Linux by chaining two older kernel bugs within the TCP implementation, requiring no authentication.",
+      "date": "2026-12-26T18:02:12.000Z",
+      "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
+      "isTopTen": true
+    },
     {
       "id": "67350814-2693-489b-b676-5adb0bda8830",
       "source": "Security Affairs",
@@ -142,7 +153,7 @@
       "summary": "PaperCut urged customers to disconnect internet-facing servers to prevent exploitation ahead of upcoming security patches. The warning comes in response to active AI-assisted attack chains.",
       "date": "2026-12-25T13:45:20.000Z",
       "link": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "9f0ed8e0-de22-4d93-95ad-1bfb18aeadc0",
@@ -197,7 +208,7 @@
       "summary": "A backdoor was discovered in the Anacron package shipped with Ubuntu and Debian, capable of executing payloads with root privileges.",
       "date": "2026-12-25T05:46:28.000Z",
       "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "98d15513-4840-451c-95ff-cc16c89ab1aa",
@@ -208,7 +219,7 @@
       "summary": "Singapore's NHG Health suffered an unauthorized access incident affecting the CRM system data of 1.1 million individuals, though no exfiltration was found.",
       "date": "2026-12-25T01:45:20.000Z",
       "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "13746268-2ab4-4243-af49-17d700ed0294",
@@ -527,7 +538,7 @@
       "summary": "Trellix confirmed active exploits against three critical vulnerabilities in its HX endpoint security appliances prior to patch availability.",
       "date": "2026-12-23T19:42:50.000Z",
       "link": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "adbef396-06a4-4567-a332-e6c4d9d241cd",
@@ -604,7 +615,7 @@
       "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on default installations.",
       "date": "2026-12-23T16:09:00.000Z",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "c0d63670-2bda-48e2-8c5f-2369de4d0138",
@@ -5488,17 +5499,6 @@
       "summary": "Malicious actors are actively exploiting a critical vulnerability in Microsoft Internet Information Services to compromise servers.",
       "date": "2026-12-10T19:24:47.000Z",
       "link": "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
-      "isTopTen": false
-    },
-    {
-      "id": "c20cd8ec-e51b-416a-b1a8-5052528a4db7",
-      "source": "Security Affairs",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild",
-      "summary": "Fortinet has released a fix for a critical vulnerability in FortiManager that was actively exploited in the wild.",
-      "date": "2026-12-10T19:20:27.000Z",
-      "link": "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
       "isTopTen": false
     }
   ]
