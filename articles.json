@@ -1,6 +1,39 @@
 {
-  "lastUpdated": "2026-12-26T09:35:22.846Z",
+  "lastUpdated": "2026-12-26T17:31:20.247Z",
   "articles": [
+    {
+      "id": "67350814-2693-489b-b676-5adb0bda8830",
+      "source": "Security Affairs",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Critical",
+      "title": "Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan",
+      "summary": "The Lazarus group utilized a newly rewritten version of the BLINDINGCAN backdoor alongside credential theft tools during an intrusion in Japan.",
+      "date": "2026-12-26T14:24:13.000Z",
+      "link": "https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+      "isTopTen": false
+    },
+    {
+      "id": "6cf5aad0-482c-480b-b599-ba419889fbcf",
+      "source": "HackRead",
+      "tag": "Malware and Vulnerabilities",
+      "severity": "High",
+      "title": "MOTT.ADB Botnet Targets Android Phones and TV Boxes in 83 Countries",
+      "summary": "The MOTT.ADB botnet has been detected targeting Android phones and TV boxes via exposed ADB services across 83 countries.",
+      "date": "2026-12-26T10:50:55.000Z",
+      "link": "https://hackread.com/mott-adb-botnet-android-phones-tv-boxes/",
+      "isTopTen": false
+    },
+    {
+      "id": "a80f0227-0de1-47e0-8d6e-125c3ef57cc3",
+      "source": "The Hacker News",
+      "tag": "Breaches and Incidents",
+      "severity": "High",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "summary": "Italian payments group Nexi suffered a data breach exposing sensitive payment transaction details and some CVVs from approximately 42,000 transactions.",
+      "date": "2026-12-26T08:47:44.000Z",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "isTopTen": false
+    },
     {
       "id": "58ba5297-a0e5-4ad2-8202-22d662c4291b",
       "source": "Security Affairs",
@@ -109,7 +142,7 @@
       "summary": "PaperCut urged customers to disconnect internet-facing servers to prevent exploitation ahead of upcoming security patches. The warning comes in response to active AI-assisted attack chains.",
       "date": "2026-12-25T13:45:20.000Z",
       "link": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "9f0ed8e0-de22-4d93-95ad-1bfb18aeadc0",
@@ -142,7 +175,7 @@
       "summary": "An iOS certificate flaw allowed nearby attackers to silently force iPhones to open malicious AirDrop files without user interaction. Apple addressed the vulnerability in iOS 27.3.1.",
       "date": "2026-12-25T06:53:34.000Z",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "0c61d22b-439e-48bc-82d8-753bae5ad76f",
@@ -164,7 +197,7 @@
       "summary": "A backdoor was discovered in the Anacron package shipped with Ubuntu and Debian, capable of executing payloads with root privileges.",
       "date": "2026-12-25T05:46:28.000Z",
       "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "98d15513-4840-451c-95ff-cc16c89ab1aa",
@@ -406,7 +439,7 @@
       "summary": "CISA added actively exploited zero-day vulnerabilities in Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog.",
       "date": "2026-12-24T05:48:28.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "b244eed8-b84f-4491-b692-210df21d485e",
@@ -626,7 +659,7 @@
       "summary": "A DNSSEC validation flaw affects major DNS resolvers like BIND, Knot Resolver, and PowerDNS Recursor, allowing attackers to serve authenticated forged addresses for nonexistent names.",
       "date": "2026-12-23T12:56:04.000Z",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "a10238d7-cafb-4193-93c3-6cecd65e3d0c",
@@ -637,7 +670,7 @@
       "summary": "The Linux kernel project released 548 CVEs in a single day, including a 14-year-old local memory read vulnerability in the TUN network driver.",
       "date": "2026-12-23T12:16:48.000Z",
       "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "d6ca5b1d-ed70-46de-af47-678ec2b979ed",
@@ -5466,39 +5499,6 @@
       "summary": "Fortinet has released a fix for a critical vulnerability in FortiManager that was actively exploited in the wild.",
       "date": "2026-12-10T19:20:27.000Z",
       "link": "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
-      "isTopTen": false
-    },
-    {
-      "id": "18357242-a1e5-42a3-803f-d0295550f52e",
-      "source": "CyberScoop",
-      "tag": "Breaches and Incidents",
-      "severity": "High",
-      "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
-      "summary": "Multiple state unemployment systems are offline following cyberattacks that utilized AI techniques.",
-      "date": "2026-12-10T18:59:49.000Z",
-      "link": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-      "isTopTen": false
-    },
-    {
-      "id": "262b321e-8f36-498d-88fc-9494243efa71",
-      "source": "The Record",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "Low",
-      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-      "summary": "A nominee for the Trump cyber chief position committed to tackling growing cybersecurity threats during confirmation discussions.",
-      "date": "2026-12-10T18:45:00.000Z",
-      "link": "https://therecord.media/national-cyber-director-trump",
-      "isTopTen": false
-    },
-    {
-      "id": "19fd17d9-c62e-4b3f-9430-8b890e8bca84",
-      "source": "The Hacker News",
-      "tag": "Malware and Vulnerabilities",
-      "severity": "Critical",
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "summary": "A critical vulnerability in Fortinet allowing unauthenticated remote code execution is currently under active exploitation.",
-      "date": "2026-12-10T18:44:25.000Z",
-      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
       "isTopTen": false
     }
   ]
