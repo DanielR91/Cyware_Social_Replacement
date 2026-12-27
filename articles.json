@@ -1,6 +1,28 @@
 {
-  "lastUpdated": "2026-12-27T04:59:33.582Z",
+  "lastUpdated": "2026-12-27T12:53:18.683Z",
   "articles": [
+    {
+      "id": "d2137d85-0706-4c61-b0f4-c44d92d0b30b",
+      "source": "HackRead",
+      "tag": "Threat Intel & Info Sharing",
+      "severity": "Low",
+      "title": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+      "summary": "Cryptography Consulting released a new guide to assist organizations with migrating their systems to post-quantum cryptography.",
+      "date": "2026-12-27T08:30:53.000Z",
+      "link": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
+      "isTopTen": false
+    },
+    {
+      "id": "7d486c6d-55f2-410a-8a19-e6f5e265d2fa",
+      "source": "Security Affairs",
+      "tag": "Breaches and Incidents",
+      "severity": "Critical",
+      "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+      "summary": "Orlando Health confirmed that an attack by the Artex AI tool caused a major IT outage, forcing hospitals to revert to paper records.",
+      "date": "2026-12-27T08:21:10.000Z",
+      "link": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
+      "isTopTen": true
+    },
     {
       "id": "7e78a3b4-c85a-4451-87f4-3ba03bc26724",
       "source": "Security Affairs",
@@ -10,7 +32,7 @@
       "summary": "AI-driven cyberattacks targeted over 50 Chinese payment firms, exploiting enterprise systems to manipulate financial transfers and steal millions of yuan.",
       "date": "2026-12-27T00:02:40.000Z",
       "link": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "553f1b6c-e1c1-4544-8487-8cb1befdf9c4",
@@ -21,7 +43,7 @@
       "summary": "A security researcher demonstrated a remote root exploit for Linux by chaining two older kernel bugs within the TCP implementation, requiring no authentication.",
       "date": "2026-12-26T18:02:12.000Z",
       "link": "https://securityaffairs.com/206516/security/linux-tcp-exploit-chains-two-old-kernel-bugs-to-gain-remote-root-access.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "67350814-2693-489b-b676-5adb0bda8830",
@@ -197,7 +219,7 @@
       "summary": "An iOS certificate flaw allowed nearby attackers to silently force iPhones to open malicious AirDrop files without user interaction. Apple addressed the vulnerability in iOS 27.3.1.",
       "date": "2026-12-25T06:53:34.000Z",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "0c61d22b-439e-48bc-82d8-753bae5ad76f",
@@ -230,7 +252,7 @@
       "summary": "Singapore's NHG Health suffered an unauthorized access incident affecting the CRM system data of 1.1 million individuals, though no exfiltration was found.",
       "date": "2026-12-25T01:45:20.000Z",
       "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "13746268-2ab4-4243-af49-17d700ed0294",
@@ -428,7 +450,7 @@
       "summary": "Microsoft warned of an unpatched SMB signing vulnerability in Windows 11 and Windows Server that allows attackers to forge session traffic and manipulate files.",
       "date": "2026-12-24T06:32:03.000Z",
       "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "c4b376ec-da39-491f-84bb-8e77d43cbe85",
@@ -461,7 +483,7 @@
       "summary": "CISA added actively exploited zero-day vulnerabilities in Quantum CatDV Server and Six Apart Movable Type to its Known Exploited Vulnerabilities catalog.",
       "date": "2026-12-24T05:48:28.000Z",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "b244eed8-b84f-4491-b692-210df21d485e",
@@ -538,7 +560,7 @@
       "summary": "The City of Omaha confirmed a ransomware attack involving data theft affecting hundreds of thousands of residents amid a wave of municipal cyber incidents.",
       "date": "2026-12-23T20:00:00.000Z",
       "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "609b0a46-26bb-4578-b6c1-bd4c1ab2f3dd",
@@ -626,7 +648,7 @@
       "summary": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated attackers to reset administrator passwords on default installations.",
       "date": "2026-12-23T16:09:00.000Z",
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "c0d63670-2bda-48e2-8c5f-2369de4d0138",
@@ -681,7 +703,7 @@
       "summary": "A DNSSEC validation flaw affects major DNS resolvers like BIND, Knot Resolver, and PowerDNS Recursor, allowing attackers to serve authenticated forged addresses for nonexistent names.",
       "date": "2026-12-23T12:56:04.000Z",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "isTopTen": false
+      "isTopTen": true
     },
     {
       "id": "a10238d7-cafb-4193-93c3-6cecd65e3d0c",
@@ -692,7 +714,7 @@
       "summary": "The Linux kernel project released 548 CVEs in a single day, including a 14-year-old local memory read vulnerability in the TUN network driver.",
       "date": "2026-12-23T12:16:48.000Z",
       "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "d6ca5b1d-ed70-46de-af47-678ec2b979ed",
@@ -769,7 +791,7 @@
       "summary": "Ivanti shut down its cloud ITSM platform environments after an AI-driven attack compromised a customer credential database.",
       "date": "2026-12-23T09:18:19.000Z",
       "link": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "isTopTen": true
+      "isTopTen": false
     },
     {
       "id": "551b14f2-e3e3-445d-a43a-700a1199e252",
@@ -5477,28 +5499,6 @@
       "summary": "Nestle confirmed a security incident following claims by multiple hacking groups that nearly a million user records were stolen.",
       "date": "2026-12-10T21:30:07.000Z",
       "link": "https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
-      "isTopTen": false
-    },
-    {
-      "id": "285d34c9-cbc8-43fa-8e69-c267be448af4",
-      "source": "CyberScoop",
-      "tag": "Laws, Policy, Regulations",
-      "severity": "Low",
-      "title": "Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels",
-      "summary": "U.S. senators questioned the nominee for national cyber director regarding post-quantum cryptography preparation and federal workforce challenges.",
-      "date": "2026-12-10T20:42:47.000Z",
-      "link": "https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/",
-      "isTopTen": false
-    },
-    {
-      "id": "fd7363b6-3f2a-4727-8faa-a416a55fd0ad",
-      "source": "HackRead",
-      "tag": "Threat Intel & Info Sharing",
-      "severity": "Low",
-      "title": "How Virtual Brand Hosts Are Changing the Economics of Content Production",
-      "summary": "An article discusses the rise of virtual brand hosts and their impact on the economics of digital content production.",
-      "date": "2026-12-10T20:31:30.000Z",
-      "link": "https://hackread.com/virtual-brand-hosts-conomics-of-content-production/",
       "isTopTen": false
     }
   ]
